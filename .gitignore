@@ -12,3 +12,4 @@ assets/fonts-cache/
 
 # Test videos: large binaries, not source.
 samples/
+config.bat
